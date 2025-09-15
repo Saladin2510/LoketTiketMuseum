@@ -1,0 +1,17 @@
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\bin\Debug\net8.0-windows\PemesananTiketMuseum.exe
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\bin\Debug\net8.0-windows\PemesananTiketMuseum.deps.json
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\bin\Debug\net8.0-windows\PemesananTiketMuseum.runtimeconfig.json
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\bin\Debug\net8.0-windows\PemesananTiketMuseum.dll
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\bin\Debug\net8.0-windows\PemesananTiketMuseum.pdb
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.csproj.GenerateResource.cache
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.GeneratedMSBuildEditorConfig.editorconfig
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.AssemblyInfoInputs.cache
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.AssemblyInfo.cs
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.csproj.CoreCompileInputs.cache
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.dll
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\refint\PemesananTiketMuseum.dll
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.pdb
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.genruntimeconfig.cache
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\ref\PemesananTiketMuseum.dll
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.Properties.Resources.resources
+E:\Documents\01. PJJ SALADIN\Kelas 11\01.Semester Ganjil\02.MK2_PBT\Latihan C#\PemesananTiketMuseum\obj\Debug\net8.0-windows\PemesananTiketMuseum.LoketTiketMuseum.resources
